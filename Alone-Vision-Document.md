@@ -14,7 +14,7 @@ Identify task > explore the house > avoid monsters > perform task.
 * Varied tasks and random events to encourage multiple play thoughts.
 * An environment that can be interacted with, that can sometimes act of its own accord.
 ## Example Features
-Flashlight weapon/tool
-Ghost AI
-Task Array
-Difficulty settings
+* Flashlight weapon/tool
+* Ghost AI
+* Task Array
+* Difficulty settings
