@@ -1,3 +1,4 @@
+# Introduction
 Hello, to those who don't know, my name is Tim Chatman and I'm a junior game designer and producer who has worked on several independent projects. I decided that I would take on the task of teaching myself the Unreal engine a few years ago, and now after developing my skills I have decided now would be a good time to launch a project on my own. Not just any project, but a one-month long project. My hope is to start here and by January I want to be working on a new project. However, I am still likely to stick with this survival game until I feel the game is feature complete. But until then I will be writing these journals to document my progress after each weekly sprint. Not only as a document of my work but as a personal retrospective to help guide my actions throughout this process. So with that introduction out of the way, I will detail my process throughout this past week's sprint.
 
 # Sprint #1 November 30th - December 7th
